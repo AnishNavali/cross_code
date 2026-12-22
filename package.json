@@ -1,0 +1,57 @@
+{
+  "name": "@anishnavali/cross-code",
+  "version": "0.1.0",
+  "description": "Switch seamlessly between AI coding CLIs (pi, codex, antigravity, claude code, opencode, gemini cli, aider) with shared raw transcript handoff.",
+  "license": "MIT",
+  "author": "AnishNavali",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AnishNavali/cross-code.git"
+  },
+  "homepage": "https://github.com/AnishNavali/cross-code#readme",
+  "bugs": {
+    "url": "https://github.com/AnishNavali/cross-code/issues"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "coding-agent",
+    "codex",
+    "claude-code",
+    "antigravity",
+    "opencode",
+    "gemini-cli",
+    "aider",
+    "pi",
+    "handoff",
+    "context-sharing"
+  ],
+  "type": "module",
+  "bin": {
+    "xc": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "!dist/test",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "node --test dist/test/*.test.js",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "dependencies": {
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
